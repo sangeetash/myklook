@@ -48,11 +48,11 @@ export const packages: Package[] = [
     theme: "Classic",
     emoji: "🗼",
     gradient: "from-rose-500 to-orange-400",
-    price: 799,
-    originalPrice: 999,
+    price: 1099,
+    originalPrice: 1399,
     rating: 4.8,
     reviews: 2143,
-    duration: "5 days / 4 nights",
+    duration: "7 days / 6 nights",
     groupSize: "Up to 15 travelers",
     highlights: [
       "Senso-ji Temple & Nakamise shopping street",
@@ -62,7 +62,7 @@ export const packages: Package[] = [
       "Tsukiji Outer Market food tasting",
     ],
     included: [
-      "4 nights hotel in Shinjuku (3-star)",
+      "6 nights hotel in Shinjuku (3-star)",
       "Daily breakfast",
       "Airport transfers",
       "English-speaking local guide on Days 1-3",
@@ -116,6 +116,27 @@ export const packages: Package[] = [
       },
       {
         day: 5,
+        title: "Ueno & Akihabara",
+        summary: "Museums, pandas, and an evening in electric town.",
+        stops: [
+          { time: "09:30", title: "Ueno Park & Zoo", description: "Morning stroll through the park and a visit to see the giant pandas." },
+          { time: "12:30", title: "Ameya-Yokocho Market", description: "Browse the lively street market for snacks and bargains." },
+          { time: "15:00", title: "Akihabara electronics district", description: "Explore multi-floor anime, manga, and gadget stores." },
+        ],
+      },
+      {
+        day: 6,
+        title: "Kamakura Day Trip",
+        summary: "A coastal escape to Tokyo's historic former capital.",
+        stops: [
+          { time: "08:30", title: "Train to Kamakura", description: "Scenic ride south to the seaside town of Kamakura." },
+          { time: "10:00", title: "Great Buddha of Kamakura", description: "Visit the towering bronze Daibutsu at Kotoku-in." },
+          { time: "12:00", title: "Hase-dera Temple", description: "Explore the hillside temple gardens overlooking the coast." },
+          { time: "15:00", title: "Komachi-dori shopping street", description: "Browse local snacks and crafts before the train back to Tokyo." },
+        ],
+      },
+      {
+        day: 7,
         title: "Shinjuku & Departure",
         summary: "Last views and a relaxed send-off.",
         stops: [
@@ -134,11 +155,11 @@ export const packages: Package[] = [
     theme: "Family",
     emoji: "🎡",
     gradient: "from-sky-500 to-cyan-400",
-    price: 1199,
-    originalPrice: 1399,
+    price: 1699,
+    originalPrice: 1999,
     rating: 4.9,
     reviews: 1587,
-    duration: "5 days / 4 nights",
+    duration: "7 days / 6 nights",
     groupSize: "Families & small groups",
     highlights: [
       "Full day at Tokyo DisneySea",
@@ -148,7 +169,7 @@ export const packages: Package[] = [
       "Pokemon Center shopping stop",
     ],
     included: [
-      "4 nights family room hotel near Tokyo Bay",
+      "6 nights family room hotel near Tokyo Bay",
       "Daily breakfast",
       "Airport transfers with car seats on request",
       "Tokyo DisneySea 1-day passport",
@@ -199,6 +220,26 @@ export const packages: Package[] = [
       },
       {
         day: 5,
+        title: "Sanrio Puroland",
+        summary: "A full day with Hello Kitty and friends.",
+        stops: [
+          { time: "09:30", title: "Sanrio Puroland", description: "Character parades, shows, and rides at the indoor Sanrio theme park." },
+          { time: "15:00", title: "Ikebukuro arcade time", description: "Family-friendly arcades and claw machines in Ikebukuro." },
+          { time: "18:00", title: "Kid-friendly buffet dinner", description: "Easy all-you-can-eat dinner with plenty of choice for picky eaters." },
+        ],
+      },
+      {
+        day: 6,
+        title: "Yokohama Family Day Trip",
+        summary: "Noodles, harbors, and bay views just outside Tokyo.",
+        stops: [
+          { time: "09:00", title: "Cup Noodles Museum", description: "Design and make your own custom instant noodle cup." },
+          { time: "12:00", title: "Minato Mirai waterfront", description: "Lunch with views of the Yokohama Landmark Tower and Ferris wheel." },
+          { time: "14:30", title: "Yokohama Hakkeijima Sea Paradise", description: "Aquarium and gentle rides right on the water." },
+        ],
+      },
+      {
+        day: 7,
         title: "Souvenirs & Departure",
         summary: "Relaxed morning before heading home.",
         stops: [
@@ -216,11 +257,11 @@ export const packages: Package[] = [
     theme: "Food & Culture",
     emoji: "🍣",
     gradient: "from-amber-500 to-red-500",
-    price: 949,
-    originalPrice: 1150,
+    price: 1299,
+    originalPrice: 1550,
     rating: 4.9,
     reviews: 986,
-    duration: "5 days / 4 nights",
+    duration: "7 days / 6 nights",
     groupSize: "Up to 10 travelers",
     highlights: [
       "Sushi-making class with a professional chef",
@@ -230,7 +271,7 @@ export const packages: Package[] = [
       "Golden Gai bar hopping night",
     ],
     included: [
-      "4 nights boutique ryokan-style hotel",
+      "6 nights boutique ryokan-style hotel",
       "Daily breakfast + 3 dinners + 2 tastings",
       "Airport transfers",
       "All workshop and class fees",
@@ -280,6 +321,26 @@ export const packages: Package[] = [
       },
       {
         day: 5,
+        title: "Yanaka & Wagashi Making",
+        summary: "Old Tokyo backstreets and traditional sweets.",
+        stops: [
+          { time: "10:00", title: "Yanaka Ginza old town", description: "Wander one of Tokyo's last surviving pre-war shopping streets." },
+          { time: "13:00", title: "Wagashi-making workshop", description: "Hands-on class crafting traditional Japanese sweets with a local artisan." },
+          { time: "16:00", title: "Nezu Shrine", description: "Quiet, colorful shrine grounds just off the beaten path." },
+        ],
+      },
+      {
+        day: 6,
+        title: "Yokohama Chinatown Day Trip",
+        summary: "A second food culture, just a short ride from Tokyo.",
+        stops: [
+          { time: "09:30", title: "Train to Yokohama", description: "Short scenic ride to Japan's largest Chinatown." },
+          { time: "11:00", title: "Yokohama Chinatown food crawl", description: "Sample dim sum, buns, and street snacks across the district." },
+          { time: "14:30", title: "Craft beer & sake tasting", description: "Flight tasting at a Yokohama brewery before heading back to Tokyo." },
+        ],
+      },
+      {
+        day: 7,
         title: "Markets & Departure",
         summary: "A final taste of Tokyo before flying home.",
         stops: [
@@ -297,11 +358,11 @@ export const packages: Package[] = [
     theme: "Pop Culture",
     emoji: "🎮",
     gradient: "from-fuchsia-500 to-purple-500",
-    price: 869,
-    originalPrice: 1049,
+    price: 1199,
+    originalPrice: 1399,
     rating: 4.7,
     reviews: 1324,
-    duration: "5 days / 4 nights",
+    duration: "7 days / 6 nights",
     groupSize: "Up to 12 travelers",
     highlights: [
       "Ghibli Museum guided visit",
@@ -311,7 +372,7 @@ export const packages: Package[] = [
       "Themed cafe experience",
     ],
     included: [
-      "4 nights hotel in Akihabara",
+      "6 nights hotel in Akihabara",
       "Daily breakfast",
       "Airport transfers",
       "Ghibli Museum tickets",
@@ -362,6 +423,26 @@ export const packages: Package[] = [
       },
       {
         day: 5,
+        title: "Odaiba Pop Culture",
+        summary: "Life-size mechs and virtual worlds by the bay.",
+        stops: [
+          { time: "10:00", title: "Gundam Base Tokyo", description: "Explore the life-size Gundam statue and exhibition at DiverCity." },
+          { time: "13:00", title: "VR Zone / Joypolis", description: "Immersive VR attractions and arcade games at Odaiba's indoor park." },
+          { time: "17:00", title: "Anime-themed shopping", description: "Character goods stores across the Odaiba malls." },
+        ],
+      },
+      {
+        day: 6,
+        title: "Yokohama Anime & Noodles",
+        summary: "A day-trip mix of collectibles and comfort food.",
+        stops: [
+          { time: "09:30", title: "Cup Noodles Museum", description: "Interactive museum with a make-your-own noodle cup workshop." },
+          { time: "12:30", title: "Yokohama anime & collectible shops", description: "Browse specialty stores in the Yokohama Station area." },
+          { time: "15:30", title: "Minato Mirai free time", description: "Relax by the waterfront before heading back to Tokyo." },
+        ],
+      },
+      {
+        day: 7,
         title: "Last Hunt & Departure",
         summary: "Final shopping run before flying out.",
         stops: [
@@ -379,11 +460,11 @@ export const packages: Package[] = [
     theme: "Nature & Wellness",
     emoji: "🌸",
     gradient: "from-emerald-500 to-teal-400",
-    price: 899,
-    originalPrice: 1099,
+    price: 1249,
+    originalPrice: 1499,
     rating: 4.8,
     reviews: 742,
-    duration: "5 days / 4 nights",
+    duration: "7 days / 6 nights",
     groupSize: "Up to 10 travelers",
     highlights: [
       "Hakone day trip with Mt. Fuji views",
@@ -393,7 +474,7 @@ export const packages: Package[] = [
       "Kawagoe 'Little Edo' countryside day",
     ],
     included: [
-      "4 nights hotel near Shinjuku Gyoen",
+      "6 nights hotel near Shinjuku Gyoen",
       "Daily breakfast",
       "Airport transfers",
       "Hakone day-trip transport & ropeway",
@@ -444,6 +525,27 @@ export const packages: Package[] = [
       },
       {
         day: 5,
+        title: "Nikko Day Trip",
+        summary: "Ancient shrines and waterfalls in the mountains.",
+        stops: [
+          { time: "07:30", title: "Depart for Nikko", description: "Scenic train ride north into the forested mountains of Nikko." },
+          { time: "10:00", title: "Toshogu Shrine", description: "Explore the ornate, UNESCO-listed shrine complex." },
+          { time: "13:00", title: "Kegon Falls", description: "View one of Japan's most dramatic waterfalls." },
+          { time: "16:30", title: "Return to Tokyo", description: "Relaxed evening back at the hotel." },
+        ],
+      },
+      {
+        day: 6,
+        title: "Mt. Takao Forest Bathing",
+        summary: "A gentle hike and quiet nature immersion.",
+        stops: [
+          { time: "09:00", title: "Mt. Takao cable car & trail", description: "Guided forest-bathing walk up one of Tokyo's sacred mountains." },
+          { time: "12:30", title: "Summit views & shrine", description: "Panoramic views and a visit to Yakuo-in Temple." },
+          { time: "15:00", title: "Onsen foot bath", description: "Relax tired feet at a hot spring foot bath near the base." },
+        ],
+      },
+      {
+        day: 7,
         title: "Slow Morning & Departure",
         summary: "A gentle close to a restorative trip.",
         stops: [
@@ -461,11 +563,11 @@ export const packages: Package[] = [
     theme: "Luxury",
     emoji: "🥂",
     gradient: "from-slate-700 to-yellow-500",
-    price: 2899,
-    originalPrice: 3299,
+    price: 3999,
+    originalPrice: 4499,
     rating: 5.0,
     reviews: 318,
-    duration: "5 days / 4 nights",
+    duration: "7 days / 6 nights",
     groupSize: "Private, 1-6 travelers",
     highlights: [
       "Private car & driver throughout",
@@ -475,7 +577,7 @@ export const packages: Package[] = [
       "Personal shopper in Ginza",
     ],
     included: [
-      "4 nights 5-star hotel suite",
+      "6 nights 5-star hotel suite",
       "Daily breakfast + 2 fine-dining dinners",
       "Private airport transfers in a luxury vehicle",
       "Dedicated private guide & driver every day",
@@ -525,6 +627,26 @@ export const packages: Package[] = [
       },
       {
         day: 5,
+        title: "Private Hakone Escape",
+        summary: "A chauffeured day trip to hot spring country.",
+        stops: [
+          { time: "09:00", title: "Private car to Hakone", description: "Door-to-door chauffeured transfer, no group transport." },
+          { time: "11:00", title: "Private Lake Ashi cruise", description: "A reserved boat with Mt. Fuji views, weather permitting." },
+          { time: "14:00", title: "Exclusive ryokan lunch & onsen", description: "Private-use hot spring bath and a kaiseki lunch at a luxury ryokan." },
+        ],
+      },
+      {
+        day: 6,
+        title: "Kamakura & Yokohama, Privately",
+        summary: "History and harbor views with a dedicated guide.",
+        stops: [
+          { time: "10:00", title: "Private Kamakura tour", description: "Skip-the-line access to the Great Buddha and Hase-dera with a private guide." },
+          { time: "13:30", title: "Michelin lunch in Yokohama", description: "Reserved table at a Michelin-recognized restaurant overlooking the bay." },
+          { time: "16:00", title: "Private Minato Mirai cruise", description: "An evening cruise along the Yokohama waterfront." },
+        ],
+      },
+      {
+        day: 7,
         title: "Farewell",
         summary: "A relaxed, elegant departure.",
         stops: [

@@ -11,7 +11,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm text-slate-400">
-              Prebuilt 5-day Tokyo trip packages, curated by local experts. Explore the
+              Prebuilt 7-day Tokyo trip packages, curated by local experts. Explore the
               city without the planning stress.
             </p>
           </div>
@@ -20,7 +20,7 @@ export default function Footer() {
               Explore
             </h3>
             <ul className="space-y-2 text-sm">
-              <li>All 5-Day Packages</li>
+              <li>All 7-Day Packages</li>
               <li>Tokyo Attractions</li>
               <li>Family Trips</li>
               <li>Luxury Experiences</li>

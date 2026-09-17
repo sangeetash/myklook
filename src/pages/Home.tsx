@@ -16,7 +16,7 @@ export default function Home() {
             Tokyo, Japan
           </p>
           <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl">
-            5 Days in Tokyo, Perfectly Planned
+            7 Days in Tokyo, Perfectly Planned
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-rose-50">
             Prebuilt itineraries covering the temples, neon streets, food, and culture
@@ -27,7 +27,7 @@ export default function Home() {
               to="/packages"
               className="rounded-full bg-white px-6 py-3 text-sm font-bold text-rose-600 shadow-lg transition hover:bg-rose-50"
             >
-              Browse 5-Day Packages
+              Browse 7-Day Packages
             </Link>
             <Link
               to="/places"
@@ -57,7 +57,7 @@ export default function Home() {
         <div className="mb-8 flex items-end justify-between">
           <div>
             <h2 className="text-2xl font-extrabold text-slate-900">
-              Popular 5-Day Tokyo Packages
+              Popular 7-Day Tokyo Packages
             </h2>
             <p className="mt-1 text-slate-500">
               All-inclusive itineraries, ready to book.
@@ -121,7 +121,7 @@ export default function Home() {
             <h2 className="text-2xl font-extrabold text-slate-900">
               Top Tokyo Attractions
             </h2>
-            <p className="mt-1 text-slate-500">Featured in our 5-day packages.</p>
+            <p className="mt-1 text-slate-500">Featured in our 7-day packages.</p>
           </div>
           <Link
             to="/places"
@@ -154,7 +154,7 @@ export default function Home() {
       <section className="bg-slate-900 py-16 text-center text-white">
         <h2 className="text-2xl font-extrabold">Ready to Explore Tokyo?</h2>
         <p className="mt-2 text-slate-300">
-          Choose a prebuilt 5-day package and start your adventure.
+          Choose a prebuilt 7-day package and start your adventure.
         </p>
         <Link
           to="/packages"

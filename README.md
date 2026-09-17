@@ -1,6 +1,6 @@
 # TokyoGo
 
-A Klook-style trip-booking site for Tokyo, featuring prebuilt 5-day travel packages with day-by-day itineraries.
+A Klook-style trip-booking site for Tokyo, featuring prebuilt 7-day travel packages with day-by-day itineraries.
 
 ## Features
 

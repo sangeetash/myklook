@@ -20,7 +20,7 @@ export default function Navbar() {
             Home
           </NavLink>
           <NavLink to="/packages" className={linkClass}>
-            5-Day Packages
+            7-Day Packages
           </NavLink>
           <NavLink to="/places" className={linkClass}>
             Places
