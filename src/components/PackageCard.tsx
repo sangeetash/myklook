@@ -9,6 +9,8 @@ export default function PackageCard({ pkg }: { pkg: Package }) {
   return (
     <Link
       to={`/packages/${pkg.id}`}
+      data-testid="package-card"
+      data-package-id={pkg.id}
       className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl"
     >
       <div
@@ -42,7 +44,7 @@ export default function PackageCard({ pkg }: { pkg: Package }) {
                 ${pkg.originalPrice}
               </div>
             )}
-            <div className="text-lg font-extrabold text-slate-900">
+            <div data-testid="package-price" className="text-lg font-extrabold text-slate-900">
               ${pkg.price}
               <span className="text-xs font-normal text-slate-400"> / person</span>
             </div>

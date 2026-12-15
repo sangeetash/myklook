@@ -43,7 +43,12 @@ export default function Home() {
               ["4.8★", "Average Rating"],
               ["5,000+", "Happy Travelers"],
             ].map(([stat, label]) => (
-              <div key={label} className="rounded-xl bg-white/10 p-4 backdrop-blur">
+              <div
+                key={label}
+                data-testid="stat-card"
+                data-stat-label={label}
+                className="rounded-xl bg-white/10 p-4 backdrop-blur"
+              >
                 <div className="text-2xl font-extrabold">{stat}</div>
                 <div className="text-xs text-rose-50">{label}</div>
               </div>

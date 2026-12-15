@@ -30,6 +30,9 @@ export default function Packages() {
           <button
             key={theme}
             onClick={() => setActiveTheme(theme)}
+            data-testid="theme-filter"
+            data-theme={theme}
+            aria-pressed={activeTheme === theme}
             className={`rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors ${
               activeTheme === theme
                 ? "border-rose-600 bg-rose-600 text-white"
@@ -46,7 +49,7 @@ export default function Packages() {
           No packages found for this theme yet.
         </p>
       ) : (
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div data-testid="package-grid" className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((pkg) => (
             <PackageCard key={pkg.id} pkg={pkg} />
           ))}

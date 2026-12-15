@@ -13,6 +13,7 @@ export default function Places() {
         {places.map((place) => (
           <div
             key={place.id}
+            data-testid="place-card"
             className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:shadow-md"
           >
             <div

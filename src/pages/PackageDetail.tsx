@@ -30,12 +30,12 @@ export default function PackageDetail() {
               <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">
                 {pkg.theme}
               </span>
-              <h1 className="mt-2 text-3xl font-extrabold sm:text-4xl">{pkg.name}</h1>
+              <h1 data-testid="package-title" className="mt-2 text-3xl font-extrabold sm:text-4xl">{pkg.name}</h1>
               <p className="mt-1 text-white/90">{pkg.tagline}</p>
               <div className="mt-3 flex flex-wrap items-center gap-4 text-sm">
                 <span>★ {pkg.rating} ({pkg.reviews.toLocaleString()} reviews)</span>
                 <span>·</span>
-                <span>{pkg.duration}</span>
+                <span data-testid="package-duration">{pkg.duration}</span>
                 <span>·</span>
                 <span>{pkg.groupSize}</span>
               </div>
@@ -71,6 +71,9 @@ export default function PackageDetail() {
                 <button
                   key={d.day}
                   onClick={() => setActiveDay(d.day)}
+                  data-testid="day-tab"
+                  data-day={d.day}
+                  aria-pressed={activeDay === d.day}
                   className={`rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors ${
                     activeDay === d.day
                       ? "border-rose-600 bg-rose-600 text-white"
@@ -81,7 +84,7 @@ export default function PackageDetail() {
                 </button>
               ))}
             </div>
-            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div data-testid="itinerary-panel" data-active-day={day.day} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
               <h3 className="text-lg font-bold text-slate-900">
                 Day {day.day}: {day.title}
               </h3>
@@ -150,13 +153,15 @@ export default function PackageDetail() {
             <div className="mt-1 flex items-center gap-3">
               <button
                 onClick={() => setTravelers((t) => Math.max(1, t - 1))}
+                data-testid="travelers-decrement"
                 className="h-9 w-9 rounded-full border border-slate-300 text-lg font-bold text-slate-600 hover:bg-slate-50"
               >
                 −
               </button>
-              <span className="w-8 text-center font-semibold">{travelers}</span>
+              <span data-testid="travelers-count" className="w-8 text-center font-semibold">{travelers}</span>
               <button
                 onClick={() => setTravelers((t) => Math.min(12, t + 1))}
+                data-testid="travelers-increment"
                 className="h-9 w-9 rounded-full border border-slate-300 text-lg font-bold text-slate-600 hover:bg-slate-50"
               >
                 +
@@ -165,18 +170,19 @@ export default function PackageDetail() {
 
             <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4 text-sm">
               <span className="text-slate-500">Total</span>
-              <span className="text-lg font-extrabold text-slate-900">
+              <span data-testid="total-price" className="text-lg font-extrabold text-slate-900">
                 ${(pkg.price * travelers).toLocaleString()}
               </span>
             </div>
 
             {booked ? (
-              <div className="mt-4 rounded-lg bg-emerald-50 p-3 text-center text-sm font-semibold text-emerald-700">
+              <div data-testid="booking-confirmation" className="mt-4 rounded-lg bg-emerald-50 p-3 text-center text-sm font-semibold text-emerald-700">
                 🎉 Request received! This is a demo — no real booking was made.
               </div>
             ) : (
               <button
                 onClick={() => setBooked(true)}
+                data-testid="reserve-button"
                 className="mt-4 w-full rounded-full bg-rose-600 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-rose-700"
               >
                 Reserve This Package
@@ -199,6 +205,7 @@ export default function PackageDetail() {
             <Link
               key={r.id}
               to={`/packages/${r.id}`}
+              data-testid="related-package"
               className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:shadow-md"
             >
               <div
